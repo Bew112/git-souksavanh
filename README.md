@@ -1,4 +1,7 @@
 https://killercoda.com/pawelpiwosz/course/gitFundamentals/git-01-installation
+
+
+
 root@ubuntu:~$ subo apt update
 Command 'subo' not found, did you mean:
   command 'sumo' from deb sumo (1.18.0+dfsg-3build2)
